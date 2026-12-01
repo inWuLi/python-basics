@@ -14,7 +14,6 @@ def dist_loop(P):
 #广播版：
 def dist_broadcast(P):
     diff = P[: , None , :] - P[None , : , :]
-    print(diff.shape)
     return np.sqrt((diff**2).sum(axis=2))
 
 
